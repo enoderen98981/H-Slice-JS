@@ -1,2 +1,1 @@
-# H-Slice-JS
-H-Slice-JS
+Giving Every Mod!
